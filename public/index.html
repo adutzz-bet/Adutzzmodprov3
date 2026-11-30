@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090811">
+  <meta name="description" content="AdutzzModpro V3 - katalog aplikasi dan game Android dari sumber resmi dan berizin.">
+  <title>AdutzzModpro V3</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">A</span><span>ADUTZZ<span class="purple">MODPRO</span><small>VERSION 3.0</small></span></a>
+    <nav><a href="#katalog">Katalog</a><a href="#tentang">Tentang</a><button class="admin-open" id="adminOpen">Admin</button></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> ANDROID APP DISCOVERY</div>
+      <h1>Temukan aplikasi<br>favoritmu <span class="gradient">di satu tempat.</span></h1>
+      <p>Jelajahi aplikasi, game, dan proyek open-source Android. Pilih sumber resmi dan unduhan yang berizin.</p>
+      <div class="hero-actions"><a class="btn primary" href="#katalog">Jelajahi katalog <span>↗</span></a><a class="btn ghost" href="https://play.google.com/store" target="_blank" rel="noopener">Buka Play Store</a></div>
+      <div class="stats"><div><b id="appCount">—</b><span>APLIKASI TERDAFTAR</span></div><div><b>24/7</b><span>AKSES WEBSITE</span></div><div><b>V3</b><span>PLATFORM</span></div></div>
+    </section>
+
+    <section class="catalog section" id="katalog">
+      <div class="section-heading"><div><div class="eyebrow">DISCOVER SOMETHING NEW</div><h2>Katalog <span class="purple">aplikasi</span></h2></div><span class="live"><i></i> KATALOG ONLINE</span></div>
+      <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Cari aplikasi atau game..." autocomplete="off"><kbd>SEARCH</kbd></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="Semua">Semua</button>
+        <button class="filter" data-category="Game">Game</button>
+        <button class="filter" data-category="Komunikasi">Komunikasi</button>
+        <button class="filter" data-category="Produktivitas">Produktivitas</button>
+        <button class="filter" data-category="Musik">Musik</button>
+        <button class="filter" data-category="Video">Video</button>
+        <button class="filter" data-category="Browser">Browser</button>
+        <button class="filter" data-category="MOD Legal">MOD Legal</button>
+      </div>
+      <div class="result-line"><span id="resultText">Memuat katalog...</span><a href="https://play.google.com/store/search?q=apps&c=apps" target="_blank" rel="noopener">Cari lebih banyak di Google Play ↗</a></div>
+      <div class="app-grid" id="appGrid"><div class="loading">Memuat aplikasi...</div></div>
+      <div class="empty hidden" id="empty">Tidak ada aplikasi yang cocok. Coba kata kunci lain.</div>
+    </section>
+
+    <section class="notice section" id="tentang">
+      <div class="notice-icon">✦</div><div><h3>Unduh dengan lebih bijak</h3><p>Katalog ini menautkan ke Google Play, repositori proyek, atau sumber yang memiliki izin. Kami tidak mengubah otomatis aplikasi Play Store dan tidak menyediakan modifikasi tanpa izin.</p></div>
+    </section>
+  </main>
+  <footer><a class="brand small-brand" href="#"><span class="brand-mark">A</span><span>ADUTZZ<span class="purple">MODPRO</span></span></a><span>© 2026 AdutzzModpro V3 · Dibuat untuk Android</span></footer>
+
+  <div class="modal hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <div class="modal-card"><button class="close" id="adminClose" aria-label="Tutup">×</button>
+      <div class="eyebrow">ADMIN CONTROL</div><h2 id="adminTitle">Tambah aplikasi</h2>
+      <p class="modal-desc">Masukkan kunci admin dari Environment Variables Render.</p>
+      <form id="adminForm">
+        <label>Kunci admin<input id="adminKey" type="password" required placeholder="ADMIN_KEY"></label>
+        <label>Nama aplikasi<input id="appName" required maxlength="80" placeholder="Contoh: Aplikasi Saya"></label>
+        <label>Kategori<select id="appCategory"><option>Game</option><option>Komunikasi</option><option>Produktivitas</option><option>Musik</option><option>Video</option><option>Browser</option><option>MOD Legal</option><option>Lainnya</option></select></label>
+        <label>Deskripsi<textarea id="appDescription" maxlength="500" placeholder="Deskripsi singkat"></textarea></label>
+        <label>URL sumber resmi<input id="appUrl" type="url" required placeholder="https://..."></label>
+        <label>Jenis sumber<select id="appKind"><option value="official">Resmi</option><option value="opensource">Open-source</option><option value="authorized">MOD berizin</option></select></label>
+        <label>Nama sumber<input id="appSource" placeholder="Google Play / GitHub resmi"></label>
+        <button class="btn primary submit" type="submit">Simpan aplikasi</button><p id="adminMessage" class="form-message"></p>
+      </form>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
